@@ -1,0 +1,21 @@
+{
+  "windows":[
+    {"partition":"room-a","start":20,"end":23},
+    {"partition":"room-b","start":10,"end":12},
+    {"partition":"room-c","start":1,"end":2}
+  ],
+  "observations":[
+    {"partition":"room-a","offset":23,"event_token":"a23"},
+    {"partition":"room-a","offset":20,"event_token":"a20"},
+    {"partition":"room-a","offset":20,"event_token":"a20"},
+    {"partition":"room-a","offset":21,"event_token":"a21"},
+    {"partition":"room-a","offset":24,"event_token":"a24"},
+    {"partition":"room-b","offset":10,"event_token":"b10"},
+    {"partition":"room-b","offset":11,"event_token":"b11"},
+    {"partition":"room-b","offset":11,"event_token":"b11-changed"},
+    {"partition":"room-b","offset":12,"event_token":"b12"},
+    {"partition":"room-c","offset":0,"event_token":"c0"},
+    {"partition":"room-c","offset":2,"event_token":"c2"},
+    {"partition":"room-c","offset":1,"event_token":"c1"}
+  ]
+}
